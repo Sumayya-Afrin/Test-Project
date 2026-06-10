@@ -1,0 +1,20 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Allure reports
+allure-results/
+allure-report/
+
+test-results.json
+test-results.xml
+.env
+test-data/
+
+cucumber-report
+cucumber-html-report
